@@ -1,5 +1,13 @@
 # Assignment 8: Handwritten Digit Recognition using Artificial Neural Networks (ANN)
 
+## Details
+
+- Name : Shubhdeep Singh
+- Application No. : IN26011804
+- College Reg. No. : 23BCE11460
+- Batch No. : 1(A)
+- Email Id : shubhdeep.23bce11460@vitbhopal.ac.in
+
 ## Objective
 Automate the recognition of handwritten digits (0–9) on postal codes for a postal service organization by building and evaluating an Artificial Neural Network (ANN) trained on the MNIST dataset.
 
